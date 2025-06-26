@@ -1,3 +1,7 @@
+logs/
+venv/
+env/
+.venv/
 # Prerequisites
 *.d
 
